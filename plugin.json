@@ -13,7 +13,7 @@
   "entry": {
     "module": "stitch_opencode"
   },
-  "capabilities": [],
+  "capabilities": ["process.env"],
   "outputs": [],
   "signature": "",
   "contributions": {
